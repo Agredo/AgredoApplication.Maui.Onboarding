@@ -1,12 +1,18 @@
 # AgredoApplication.Maui.Onboarding
 
-**English** · [Deutsch](README.de.md)
+**English** · [Deutsch](https://github.com/Agredo/AgredoApplication.Maui.Onboarding/blob/main/README.de.md)
 
 An onboarding for .NET MAUI that you describe instead of drawing it. Steps can depend on earlier answers, the progress survives closing the app, and an update only shows what is new.
 
 ## Setup
 
-Requires .NET 11. Reference `AgredoApplication.Maui.Onboarding` in the MAUI project. View models and services only need `AgredoApplication.Onboarding`, which does not know MAUI.
+Requires .NET 11.
+
+```
+dotnet add package AgredoApplication.Maui.Onboarding
+```
+
+View models and services in projects of their own only need `AgredoApplication.Onboarding`, which does not know MAUI.
 
 ```csharp
 builder.UseAgredoOnboarding(options =>
@@ -92,6 +98,10 @@ AgredoApplication.Onboarding.Tests  → xUnit v3
 
 [UniFit](https://github.com/Agredo/UniFit) uses this framework.
 
+## Publishing
+
+A tag such as `v0.1.0` publishes both packages with that version on nuget.org.
+
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/Agredo/AgredoApplication.Maui.Onboarding/blob/main/LICENSE)

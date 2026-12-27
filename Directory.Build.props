@@ -20,7 +20,15 @@
 		<Authors>Agredo</Authors>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<RepositoryUrl>https://github.com/Agredo/AgredoApplication.Maui.Onboarding</RepositoryUrl>
-		<PackageTags>maui;onboarding</PackageTags>
+		<PackageProjectUrl>https://github.com/Agredo/AgredoApplication.Maui.Onboarding</PackageProjectUrl>
+		<PackageTags>maui;onboarding;first-run;wizard</PackageTags>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+		<!-- Not every public member needs a comment. -->
+		<NoWarn>$(NoWarn);CS1591</NoWarn>
+		<PublishRepositoryUrl>true</PublishRepositoryUrl>
+		<IncludeSymbols>true</IncludeSymbols>
+		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="$([MSBuild]::IsOSPlatform('windows'))
@@ -34,4 +42,8 @@
 					And $([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) != 'windows'">
 		<IsRidAgnostic>true</IsRidAgnostic>
 	</PropertyGroup>
+
+	<ItemGroup Condition="'$(IsPackable)' != 'false'">
+		<None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="\" Visible="false" />
+	</ItemGroup>
 </Project>

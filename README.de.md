@@ -6,7 +6,13 @@ Ein Onboarding für .NET MAUI, das man beschreibt statt zeichnet. Schritte könn
 
 ## Einrichten
 
-Setzt .NET 11 voraus. Das MAUI-Projekt verweist auf `AgredoApplication.Maui.Onboarding`. ViewModels und Services brauchen nur `AgredoApplication.Onboarding`, das kein MAUI kennt.
+Setzt .NET 11 voraus.
+
+```
+dotnet add package AgredoApplication.Maui.Onboarding
+```
+
+Eigene Projekte für ViewModels und Services brauchen nur `AgredoApplication.Onboarding`, das kein MAUI kennt.
 
 1. `builder.UseAgredoOnboarding(options => { … })` in `MauiProgram` aufrufen.
 2. Einen `OnboardingFlow` mit seinen Schritten beschreiben. Ein vollständiges Beispiel steht in der [englischen README](README.md#setup).
@@ -40,6 +46,10 @@ Jeder Schritt kennt `ShowWhen`, `IsOptional`, `NextText` und `Since`. Für mehr 
 ## Neues zeigen
 
 `Version` des Ablaufs erhöhen und bei neuen Schritten `Since` auf diese Zahl setzen. Neue Nutzer sehen alles, bestehende nur die neuen Schritte. Wer die App schon vor dem Onboarding hatte, wird mit `IOnboardingService.MarkAsSeenAsync` vermerkt.
+
+## Veröffentlichen
+
+Ein Tag wie `v0.1.0` veröffentlicht beide Pakete mit dieser Version auf nuget.org.
 
 ## Lizenz
 
