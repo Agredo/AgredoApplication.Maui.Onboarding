@@ -49,7 +49,7 @@ Jeder Schritt kennt `ShowWhen`, `IsOptional`, `NextText` und `Since`. Für mehr 
 
 ## Veröffentlichen
 
-Ein Tag wie `v0.1.0` veröffentlicht beide Pakete mit dieser Version auf nuget.org.
+Jeder gemergte Pull Request veröffentlicht beide Pakete auf nuget.org und legt ein GitHub-Release an. Normal folgt auf 0.1.0 die 0.1.1. Die Labels `minor` und `major` erhöhen stattdessen diese Stelle, `no-release` veröffentlicht nichts, reine Änderungen an der Doku ebenfalls nicht. Der Workflow lässt sich auch von Hand starten.
 
 ## Lizenz
 
