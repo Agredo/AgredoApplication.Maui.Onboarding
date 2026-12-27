@@ -6,7 +6,7 @@ Ein Onboarding für .NET MAUI, das man beschreibt statt zeichnet. Schritte könn
 
 ## Einrichten
 
-Setzt .NET 11 voraus.
+Setzt .NET 11 voraus. Läuft auf Android 24+, iOS 15+, Mac Catalyst 15+, Windows 10.0.19041+ und reinem `net11.0`, zum Beispiel in Avalonia-Apps unter Linux. Apps mit einer neueren Windows-Version können das Paket ebenfalls nutzen.
 
 ```
 dotnet add package AgredoApplication.Maui.Onboarding
