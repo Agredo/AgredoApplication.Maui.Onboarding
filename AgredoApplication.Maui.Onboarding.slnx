@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AgredoApplication.Onboarding/AgredoApplication.Onboarding.csproj" />
+  <Project Path="AgredoApplication.Maui.Onboarding/AgredoApplication.Maui.Onboarding.csproj" />
+  <Project Path="AgredoApplication.Onboarding.Tests/AgredoApplication.Onboarding.Tests.csproj" />
+</Solution>
