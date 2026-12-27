@@ -199,7 +199,7 @@ public static class StepViews
             FontFamily = context.Theme.FontFamily,
         };
         SemanticProperties.SetDescription(entry, step.Title.Value);
-        entry.TextChanged += (_, change) => context.Answers.Set(step.Id, change.NewTextValue ?? string.Empty);
+        entry.TextChanged += (_, change) => context.Answers.Set(step.Id, new[] { change.NewTextValue ?? string.Empty });
         return entry;
     }
 

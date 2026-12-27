@@ -135,7 +135,7 @@ public partial class OnboardingView : ContentView
 
         if (!current.Title.IsEmpty)
         {
-            SemanticScreenReader.Announce(current.Title.Value);
+            ScreenReader.Announce(current.Title.Value);
         }
     }
 

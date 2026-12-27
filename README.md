@@ -6,7 +6,7 @@ An onboarding for .NET MAUI that you describe instead of drawing it. Steps can d
 
 ## Setup
 
-Requires .NET 11.
+Requires .NET 11. Runs on Android 24+, iOS 15+, Mac Catalyst 15+, Windows 10.0.19041+ and plain `net11.0`, for example in Avalonia apps on Linux. Apps that target a newer Windows version can use the package too.
 
 ```
 dotnet add package AgredoApplication.Maui.Onboarding
